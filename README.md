@@ -32,6 +32,12 @@ Want it all in one? Use `https://biking.network/mcp`.
 claude mcp add --transport http biking-network https://biking.network/mcp
 ```
 
+Or install all three servers as a plugin:
+
+```
+/plugin install biking-network --marketplace bikingnetwork/biking-network-mcp
+```
+
 **Cursor, Windsurf and others**
 
 ```json
