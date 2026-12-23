@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "network.biking/bikes",
+  "title": "Biking Network: every bike, every size",
+  "description": "About 850 current bikes size by size: geometry, sized parts, rider height, fit matching, manuals.",
+  "version": "3.0.0",
+  "websiteUrl": "https://biking.network/mcp/bikes",
+  "icons": [
+    {
+      "src": "https://biking.network/og/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://biking.network/mcp/bikes"
+    }
+  ]
+}

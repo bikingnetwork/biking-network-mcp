@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "network.biking/routes",
+  "title": "Biking Network: cycling route planner",
+  "description": "Plan bike routes and see them in the chat: live 2D and 3D maps, loops, tours, edits, GPX/TCX/FIT.",
+  "version": "3.0.0",
+  "websiteUrl": "https://biking.network/mcp/routes",
+  "icons": [
+    {
+      "src": "https://biking.network/og/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://biking.network/mcp/routes"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "network.biking/races",
+  "title": "Biking Network Races: bike races, triathlons and courses",
+  "description": "Bike races & triathlons worldwide: find, rank, plan; every course and climb analysed; finish time.",
+  "version": "7.0.0",
+  "websiteUrl": "https://biking.network/mcp/races",
+  "icons": [
+    {
+      "src": "https://biking.network/og/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://biking.network/mcp/races"
+    }
+  ]
+}
