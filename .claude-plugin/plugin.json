@@ -1,0 +1,23 @@
+{
+  "name": "biking-network",
+  "version": "1.0.0",
+  "description": "Three free cycling MCP servers: a route planner with maps and GPX files, bike races and triathlons, and about 850 current bikes size by size.",
+  "author": {
+    "name": "Biking Network",
+    "email": "team@biking.network",
+    "url": "https://biking.network"
+  },
+  "homepage": "https://biking.network/mcp",
+  "repository": "https://github.com/bikingnetwork/biking-network-mcp",
+  "license": "MIT",
+  "keywords": [
+    "cycling",
+    "route-planner",
+    "gpx",
+    "bike-races",
+    "triathlon",
+    "bikes",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://biking.network/privacy/"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "biking-network",
+  "description": "MCP servers of Biking Network for Claude Code.",
+  "owner": {
+    "name": "Biking Network",
+    "email": "team@biking.network"
+  },
+  "plugins": [
+    {
+      "name": "biking-network",
+      "source": "./",
+      "description": "Three free cycling MCP servers: route planner, races, bikes."
+    }
+  ]
+}
