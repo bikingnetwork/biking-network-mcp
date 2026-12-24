@@ -15,7 +15,7 @@ Free remote [MCP](https://modelcontextprotocol.io) servers for everything around
 | Server | What it knows | Address |
 |---|---|---|
 | 🏁 **Races** | Bike races and triathlons worldwide, every course and climb analysed | `https://biking.network/mcp/races` |
-| 🚲 **Bikes** | About 850 current bikes, size by size | `https://biking.network/mcp/bikes` |
+| 🚲 **Bikes** | A large, growing catalogue of current bikes, size by size | `https://biking.network/mcp/bikes` |
 | 🗺️ **Routes** | Cycling route planner with a live 2D and 3D map in the chat | `https://biking.network/mcp/routes` |
 
 Want it all in one? Use `https://biking.network/mcp`.
@@ -65,7 +65,7 @@ The map opens inside apps that support MCP Apps. Everywhere else you get a link,
 ## Tools
 
 <details>
-<summary><b>Races</b>: 13 tools, 5 prompts</summary>
+<summary><b>Races</b></summary>
 
 | Tool | What it does |
 |---|---|
@@ -87,7 +87,7 @@ Prompts: `find_my_race`, `race_briefing`, `plan_my_season`, `race_day_plan`, `ch
 </details>
 
 <details>
-<summary><b>Bikes</b>: 19 tools</summary>
+<summary><b>Bikes</b></summary>
 
 | Tool | What it does |
 |---|---|
@@ -106,7 +106,7 @@ Prompts: `find_my_race`, `race_briefing`, `plan_my_season`, `race_day_plan`, `ch
 </details>
 
 <details>
-<summary><b>Routes</b>: 11 tools</summary>
+<summary><b>Routes</b></summary>
 
 | Tool | What it does |
 |---|---|
