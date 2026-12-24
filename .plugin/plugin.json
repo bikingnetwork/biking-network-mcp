@@ -1,7 +1,7 @@
 {
   "name": "biking-network",
-  "version": "1.0.0",
-  "description": "Three free cycling MCP servers: a route planner with maps and GPX files, bike races and triathlons, and about 850 current bikes size by size.",
+  "version": "1.0.1",
+  "description": "Three free cycling MCP servers: a route planner with maps and GPX files, bike races and triathlons, and a growing catalogue of current bikes, size by size.",
   "author": {
     "name": "Biking Network",
     "email": "team@biking.network",
