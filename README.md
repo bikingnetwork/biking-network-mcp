@@ -114,7 +114,7 @@ Prompts: `find_my_race`, `race_briefing`, `plan_my_season`, `race_day_plan`, `ch
 | `suggest_loops` | Loops by distance or hours, direction and climbing |
 | `area_overview` | Where riding is good |
 | `show_route` | Live 2D and 3D map, link, embed code, picture |
-| `edit_route` | 21 edit operations, every edit is a new version |
+| `edit_route` | Step-by-step edits, every edit is a new version |
 | `analyze_route`, `compare_routes` | Climbs, surface, traffic, splits |
 | `find_along_route` | Water, food, bike shops, beds and stations on the way |
 | `plan_days` | A tour in days that end near a place to sleep |
