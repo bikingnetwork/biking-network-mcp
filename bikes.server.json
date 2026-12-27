@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "network.biking/bikes",
   "title": "Biking Network: every bike, every size",
-  "description": "A growing bike catalogue, size by size: geometry, sized parts, rider height, fit matching, manuals.",
-  "version": "3.0.1",
+  "description": "Every bike, size by size: geometry, parts, prices, recalls, fit by height, gear reviews, pressure.",
+  "version": "3.1.1",
   "websiteUrl": "https://biking.network/mcp/bikes",
   "icons": [
     {

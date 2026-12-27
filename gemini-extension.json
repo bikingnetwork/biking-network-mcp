@@ -1,0 +1,16 @@
+{
+  "name": "biking-network",
+  "version": "1.1.0",
+  "description": "Cycling in Gemini CLI: plan bike routes with maps and GPX files, find bike races and triathlons, choose a bike and the right size.",
+  "mcpServers": {
+    "biking-network-races": {
+      "httpUrl": "https://biking.network/mcp/races"
+    },
+    "biking-network-bikes": {
+      "httpUrl": "https://biking.network/mcp/bikes"
+    },
+    "biking-network-routes": {
+      "httpUrl": "https://biking.network/mcp/routes"
+    }
+  }
+}

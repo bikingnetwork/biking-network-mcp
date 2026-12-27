@@ -38,6 +38,12 @@ Or install all three servers as a plugin:
 /plugin install biking-network --marketplace bikingnetwork/biking-network-mcp
 ```
 
+**Gemini CLI**, all three servers as an extension:
+
+```bash
+gemini extensions install https://github.com/bikingnetwork/biking-network-mcp
+```
+
 **Cursor, Windsurf and others**
 
 ```json
@@ -49,8 +55,9 @@ Or install all three servers as a plugin:
 - Plan three 60 km loops from Girona and show them on a map.
 - Split Kraków to Zakopane into two days and find water, food and a place to sleep.
 - Find gravel races within 200 km of Girona in May with less than 1500 m of climbing.
-- How long will the Marmotte take me at 230 W and 72 kg, and is 34×30 low enough?
+- How long will the Marmotte take me at 230 W and 72 kg, will I make the time limits, and is 34×30 low enough?
 - I am 182 cm with an 86 cm inseam. Which size of the Cervélo Caledonia, and what saddle height?
+- Is there an open recall on my Canyon, and which serial numbers does it cover?
 
 ## Routes on a live map
 
@@ -70,14 +77,15 @@ The map opens inside apps that support MCP Apps. Everywhere else you get a link,
 | Tool | What it does |
 |---|---|
 | `search_races` | Find and rank races by place, date, type, distance, climbing, terrain, weather |
-| `get_race` | One race: dates with sources, courses, climbs, GPX, fee, weather |
+| `get_race` | One race: dates with sources, courses, climbs, GPX, time limits, feed stations, water, fee, weather |
 | `get_race_course` | Elevation profile of one distance |
 | `analyze_course` | Sections, splits, gradient bands, steepest parts, finale |
 | `search_climbs` | Every climb of every course, ranked and filtered |
 | `races_near_race` | Races near another race in place and time |
 | `race_calendar` | Season month by month, with an .ics feed |
-| `compare_races` | 2 to 8 races side by side |
-| `estimate_race_time` | Finish time, climb splits, gearing, fuelling |
+| `compare_races` | 2 to 8 races side by side: climbing, terrain, weather, fee, time limit |
+| `estimate_race_time` | Finish time against the time limits, climb splits, gearing, fuelling |
+| `famous_routes` | Classic climbs and long-distance cycle routes, with drinking water on the way |
 | `bike_for_race` | One exact bike against one race |
 | `list_race_categories` | Catalogue sections and sources |
 | `gearing`, `speed_power` | Gear and power calculators |
@@ -98,6 +106,8 @@ Prompts: `find_my_race`, `race_briefing`, `plan_my_season`, `race_day_plan`, `ch
 | `bike_standing` | Where a bike stands within its category |
 | `search_bike_parts`, `get_component` | Components, specs and the bikes that use them |
 | `search_bike_manuals` | Torque values, limits and part numbers with page links |
+| `bike_recalls` | Safety recalls that are open now: what can fail, which serial numbers, what to do |
+| `search_gear` | Lights, radars, GPS computers, pumps, tyres, power meters, trainers and helmets we have compared |
 | `bike_catalogue_overview` | Brands, types, field dictionary |
 | `gearing`, `tyre_pressure` | Calculators |
 | `list_categories`, `search_products`, `get_product`, `compare_products` | Reviewed parts and accessories |
