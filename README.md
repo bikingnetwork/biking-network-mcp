@@ -20,6 +20,8 @@ Free remote [MCP](https://modelcontextprotocol.io) servers for everything around
 
 Want it all in one? Use `https://biking.network/mcp`.
 
+No assistant at hand? The same planning works by hand in our [free bike route planner](https://biking.network/gpx/).
+
 ## Connect
 
 **Claude** (web, desktop, mobile): Settings → Connectors → Add custom connector → paste an address.
